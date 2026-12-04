@@ -7,9 +7,9 @@ int main()
 {
 	// Declare Variables
 	std::string userName;
-	int feetCalc;
-	int inchCalc;
-	double weightCalc;
+	int feetCalc = 0;
+	int inchCalc = 0;
+	double weightCalc = 0.0;
 
 	// User Interaction
 	std::cout << "Hello, whose BMI shall I calculate? ";
