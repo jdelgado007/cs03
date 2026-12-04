@@ -2,8 +2,8 @@
 
 ### EDIT BELOW
 
-Name: Nathan Greenfield
+Name: Jasmine Delgado
 
-Email: greenfield_nathan@smc.edu
+Email: delgado_jasmine_it01@student.smc.edu
 
 Platform: MAC
